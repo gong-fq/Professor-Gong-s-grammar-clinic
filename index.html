@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>GrammarProf - 龚凤乾教授双语语法导师</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.2.3",
+    "react-dom": "https://esm.sh/react-dom@19.2.3",
+    "react-dom/client": "https://esm.sh/react-dom@19.2.3/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+  <style>
+    :root { --sat: env(safe-area-inset-top); --sar: env(safe-area-inset-right); --sab: env(safe-area-inset-bottom); --sal: env(safe-area-inset-left); }
+    body, html { 
+      position: fixed; width: 100%; height: 100%; overflow: hidden; 
+      background-color: #f8fafc;
+      padding: var(--sat) var(--sar) var(--sab) var(--sal);
+    }
+    #root { height: 100%; display: flex; flex-direction: column; }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.8); opacity: 0.5; }
+      100% { transform: scale(1.3); opacity: 0; }
+    }
+    .animate-pulse-ring { animation: pulse-ring 2s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite; }
+    .chat-bubble { max-width: 85%; padding: 0.75rem 1rem; border-radius: 1.25rem; font-size: 0.9375rem; line-height: 1.5; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+    .user-bubble { background: #4f46e5; color: white; border-bottom-right-radius: 0.25rem; }
+    .model-bubble { background: white; color: #1e293b; border-bottom-left-radius: 0.25rem; border: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body class="text-slate-900">
+  <div id="root"></div>
+  <script type="module" src="index.tsx"></script>
+</body>
+</html>

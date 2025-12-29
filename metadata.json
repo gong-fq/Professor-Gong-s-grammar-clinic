@@ -1,0 +1,7 @@
+{
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "GrammarProf Bilingual Voice Assistant",
+  "description": "双语英语语法导师：龚凤乾教授"
+}
